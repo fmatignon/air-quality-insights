@@ -1,0 +1,10 @@
+# AWS credentials and env files
+offline/
+.env
+.env.*
+*Keys.csv
+.venv/
+.DS_Store
+lambda_package/*
+!lambda_package/fetch_air_quality.py
+lambda_air_quality.zip
